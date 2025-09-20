@@ -32,7 +32,15 @@ export default function Home({ adminId, posterId }) {
     requestNotificationPermission();
   }, [adminId, posterId]);
   return (
+    <div style={{
+  display: "flex",
+  justifyContent: "center",
+  alignItems: "center",
+  height: "100vh"
+}}>
+
             <LoginForm adminId={adminId} posterId={posterId} />
+            </div>
  
   );
 }
